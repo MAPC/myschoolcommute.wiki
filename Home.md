@@ -8,7 +8,6 @@
 2. Click Administer
 ![](http://i.imgur.com/uYNVUrk.png)
 
-
 3. Depending on your task, click either Districts or Schools
 ![](http://i.imgur.com/WKRRlvu.png)
 
