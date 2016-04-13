@@ -14,7 +14,7 @@
 3. Depending on your task, click either Districts or Schools
 ![](http://i.imgur.com/WKRRlvu.png)
 
-Updating School Names
+### Updating School Names
 
 4. Search for a school and select from the list below
 ![](http://i.imgur.com/BhQiEyk.png)
@@ -32,7 +32,7 @@ Updating School Names
 
 7. Click “Save” at the bottom of the page.
 
-Moving School Location
+### Moving School Location
 In the school edit view, scroll to the “Map” section. Click the “Pencil” Icon:
 ![](http://i.imgur.com/cGdE1Yw.png)
 
@@ -41,7 +41,7 @@ Then, click a point on the map, plotting the new location of the school:
 
 Finally, click “Save”.
 
-Adding a New School
+### Adding a New School
 1. Click “Add school” in the top right. 
 ![](http://i.imgur.com/Avp0n08.png)
 
