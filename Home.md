@@ -20,9 +20,9 @@
 
 2. Verify information on Mass Department of Elementary and Secondary Education
 
-	a. Visit: [http://profiles.doe.mass.edu/search/search.aspx](http://profiles.doe.mass.edu/search/search.aspx)
-	b. Search by School name to verify information
-	c. It’s very important to verify the School ID matches MassDESE’s School ID
+	* Visit: [http://profiles.doe.mass.edu/search/search.aspx](http://profiles.doe.mass.edu/search/search.aspx)
+	* Search by School name to verify information
+	*  It’s very important to verify the School ID matches MassDESE’s School ID
 
 3. Update name, ensuring that the “slug” field is updated as well to the dasherized form of “Name”
 ![](http://i.imgur.com/X7eQUuA.png)
