@@ -3,18 +3,18 @@
 
 ### Accessing Administration
 1.First, login and click “Administration Account”
-![](http://i.imgur.com/20efrGW.png)
+  ![](http://i.imgur.com/20efrGW.png)
 
 2.Click Administer
-![](http://i.imgur.com/uYNVUrk.png)
+  ![](http://i.imgur.com/uYNVUrk.png)
 
 3.Depending on your task, click either Districts or Schools
-![](http://i.imgur.com/WKRRlvu.png)
+  ![](http://i.imgur.com/WKRRlvu.png)
 
 ### Updating School Names
 
 1. Search for a school and select from the list below
-![](http://i.imgur.com/BhQiEyk.png)
+  ![](http://i.imgur.com/BhQiEyk.png)
 
 
 2. Verify information on Mass Department of Elementary and Secondary Education
@@ -24,7 +24,7 @@
 	*  It’s very important to verify the School ID matches MassDESE’s School ID
 
 3. Update name, ensuring that the “slug” field is updated as well to the dasherized form of “Name”
-![](http://i.imgur.com/X7eQUuA.png)
+  ![](http://i.imgur.com/X7eQUuA.png)
 
 
 4. Click “Save” at the bottom of the page.
