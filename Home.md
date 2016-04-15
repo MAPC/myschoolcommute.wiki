@@ -2,14 +2,6 @@
 ## MA Safe Routes to School
 
 ### Accessing Administration
-1. First, Bluh
- SOMETHING
-
-2. Bluh
- SOMETHING
-
-3. Bluh
-  SOMETHING
 1. First, login and click “Administration Account” ![](http://i.imgur.com/20efrGW.png)
 
 2. Click Administer ![](http://i.imgur.com/uYNVUrk.png)
