@@ -39,10 +39,14 @@ Then, click a point on the map, plotting the new location of the school:
 Finally, click “Save”.
 
 ### Adding a New School
-1. Click “Add school” in the top right. 
+1. Make sure school doesn’t already exist
+
+At times, schools may be renamed. The only way to check if a school already exists is to search by the School ID on the Mass DESE website: http://profiles.doe.mass.edu/search/search_link.aspx. Additionally, it is also best to search by the School ID through the admin interface. This must be done to ensure data integrity.
+
+2. Click “Add school” in the top right. 
 ![](http://i.imgur.com/Avp0n08.png)
 
-2. Fill in required fields
+3. Fill in required fields
 
 The table below explains requirements:
 
@@ -61,7 +65,8 @@ The table below explains requirements:
 |Fax  | |
 |Grades  |  Comma-separated form. For example: “PK,K,1,2,3,4,5,6”. PK= Pre-Kindergarten. K=Kindergarten.|
 |School Type |  Either “PUB” or “PRI”|
-3. Plot the school location on the map:
+
+4. Plot the school location on the map:
 ![](http://i.imgur.com/TALlp2z.gif)
 
-4. Click “Save”.
+5. Click “Save”.
