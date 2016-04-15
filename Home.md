@@ -5,7 +5,7 @@
 1. First, login and click 'Administration Account'
     ![](http://i.imgur.com/20efrGW.png)
 
-2. Click Administer 
+2. Click Administer 
     ![](http://i.imgur.com/uYNVUrk.png)
 
 3. Depending on your task, click either Districts or Schools 
