@@ -41,7 +41,7 @@ Finally, click “Save”.
 ### Adding a New School
 1. Make sure school doesn’t already exist
 
-At times, schools may be renamed. The only way to check if a school already exists is to search by the School ID on the Mass DESE website: http://profiles.doe.mass.edu/search/search_link.aspx. Additionally, it is also best to search by the School ID through the admin interface. This must be done to ensure data integrity.
+  At times, schools may be renamed. The only way to check if a school already exists is to search by the School ID on the Mass DESE website: http://profiles.doe.mass.edu/search/search_link.aspx. Additionally, it is also best to search by the School ID through the admin interface. This must be done to ensure data integrity.
 
 2. Click “Add school” in the top right. 
 ![](http://i.imgur.com/Avp0n08.png)
