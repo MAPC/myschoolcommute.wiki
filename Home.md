@@ -48,23 +48,23 @@ At times, schools may be renamed. The only way to check if a school already exis
 
 3. Fill in required fields
 
-The table below explains requirements:
+  The table below explains requirements:
 
-| Fields        | Notes         | 
-| ------------- |:--------------|
-|Name | Check MassDESE site to verify. |
-|Slug | “Slug” or “dasherized” form of “Name.” For example: “St. Bridget” is “st-bridget”|
-|Districtid | Choose the town name from the drop down.|
-|School ID |  The School ID assigned by MassDESE. Must be consistent with MassDESE for enrollment data to be pulled. Verify on http://profiles.doe.mass.edu/search/search_link.aspx|
-|Address  | |
-|Town | |
-|State  | |
-|ZIP  | |
-|Principal  | |
-|Phone  | |
-|Fax  | |
-|Grades  |  Comma-separated form. For example: “PK,K,1,2,3,4,5,6”. PK= Pre-Kindergarten. K=Kindergarten.|
-|School Type |  Either “PUB” or “PRI”|
+  | Fields        | Notes         | 
+  | ------------- |:--------------|
+  |Name | Check MassDESE site to verify. |
+  |Slug | “Slug” or “dasherized” form of “Name.” For example: “St. Bridget” is “st-bridget”|
+  |Districtid | Choose the town name from the drop down.|
+  |School ID |  The School ID assigned by MassDESE. Must be consistent with MassDESE for enrollment data to be pulled. Verify on http://profiles.doe.mass.edu/search/search_link.aspx|
+  |Address  | |
+  |Town | |
+  |State  | |
+  |ZIP  | |
+  |Principal  | |
+  |Phone  | |
+  |Fax  | |
+  |Grades  |  Comma-separated form. For example: “PK,K,1,2,3,4,5,6”. PK= Pre-Kindergarten. K=Kindergarten.|
+  |School Type |  Either “PUB” or “PRI”|
 
 4. Plot the school location on the map:
 ![](http://i.imgur.com/TALlp2z.gif)
